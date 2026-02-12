@@ -1,0 +1,50 @@
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    max-width: 600px;
+    width: 100%;
+
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.buttonsWrapper {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+
+    button {
+        width: 32px;
+        height: 32px;
+
+        border-radius: 50%;
+
+    }
+}
+
+.title {
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+
+.list {
+    height: 500px;
+
+    border-radius: 16px;
+
+    padding: 16px;
+
+    box-shadow: 0px 0px 10px 0px #0000001A;
+
+}
+
+
+.notFoundText {
+    text-align: center;
+}

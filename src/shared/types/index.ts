@@ -1,0 +1,1 @@
+export type { IToDoItem } from "./ToDoItem.type"
