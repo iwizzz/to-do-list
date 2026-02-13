@@ -1,6 +1,66 @@
 .item {
+    padding: 8px;
+
+    border-radius: 8px;
+
+    &.deleteMode {
+        border: 1px solid red;
+
+        cursor: pointer;
+
+        & .content {
+            color: grey;
+        }
+
+        animation: shakeAnimation 0.4s infinite linear;
+    }
+}
+
+@keyframes shakeAnimation {
+    0% {
+        transform: rotate(0deg);
+    }
+    25% {
+        transform: rotate(0.5deg);
+    }
+    50% {
+        transform: rotate(0deg);
+    }
+    75% {
+        transform: rotate(-0.5deg);
+
+    }
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+.content {
     display: flex;
-    justify-content: space-between;
-    gap: 16px;
-    align-items: center;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.text {
+    word-break: break-all;
+
+    font-size: 1rem;
+
+    border-radius: 8px;
+    padding: 4px;
+}
+
+.textInput {
+    display: block;
+    
+    height: max-content;
+    word-break: break-all;
+
+    width: 100%;
+
+    scrollbar-width: none;
+    resize: none;
+    padding: 4px;
+
+
 }

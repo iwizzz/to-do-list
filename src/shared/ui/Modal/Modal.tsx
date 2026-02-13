@@ -12,11 +12,11 @@ interface ModalProps{
 
 export const Modal: FC<ModalProps> = ({ isOpen, onClose, children }) => {
   if (!isOpen) return null;
+
   
   return ReactDOM.createPortal(
-    <div className={styles.wrapper}>
-      <div className={styles.modal}>
-        <button onClick={onClose}>×</button>
+    <div className={styles.wrapper} onMouseDown={onClose}>
+      <div className={styles.modal} onMouseDown={(event) => event.stopPropagation()}>
         {children}
       </div>
     </div>,

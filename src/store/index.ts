@@ -1,3 +1,3 @@
-export { default as store } from "./store"
+export { store } from "./store"
 
 export type { RootState } from './store'

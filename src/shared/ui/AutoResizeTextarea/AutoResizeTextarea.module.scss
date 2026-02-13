@@ -1,0 +1,12 @@
+.autoResizeTextarea {
+  resize: none;
+  overflow: hidden;
+  width: 100%;
+  
+  // Базовые стили, можно переопределить через className
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
